@@ -1,9 +1,9 @@
 {
-  "versionName": "0.27.28-homolog",
-  "versionCode": 2728,
-  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.28/GabeDoCavaco-0.27.28-homolog.apk",
-  "sha256": "e4230198e64f1cc1c6b350b1cb042b6f9e61c22053e043004142495dbd885504",
-  "fileSize": 158873518,
-  "releaseNotes": "Painel de auditoria: o aplicativo passa a registrar o que voce faz nele e enviar em lote. Em Ajustes, a secao Registro de uso mostra o que vai e o que nao vai.",
+  "versionName": "0.27.29-homolog",
+  "versionCode": 2729,
+  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.29/GabeDoCavaco-0.27.29-homolog.apk",
+  "sha256": "9542413cd6746ad0eacfd4dbd15129e42fc81780e500a0bc256e05903da6cfc5",
+  "fileSize": 158872906,
+  "releaseNotes": "Correcao: o log chega em segundos e nao em dez minutos, e a cifra do acervo passa a aparecer pelo titulo.",
   "required": false
 }
