@@ -1,9 +1,9 @@
 {
-  "versionName": "0.27.30-homolog",
-  "versionCode": 2730,
-  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.30/GabeDoCavaco-0.27.30-homolog.apk",
-  "sha256": "3d147e3f5169a3b57bc2fee05ec6d7859aa390c3f4d70f37914f7b9624403361",
-  "fileSize": 158873310,
-  "releaseNotes": "A cifra do acervo passa a aparecer pelo titulo no painel. O acervo inteiro estava classificado como obra privada por causa de uma marca que faltava.",
+  "versionName": "0.27.31-homolog",
+  "versionCode": 2731,
+  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.31/GabeDoCavaco-0.27.31-homolog.apk",
+  "sha256": "e92a5fe53866633e8b84802a9cd718745e5a758c9abc23f0a2f2fa75e23b47e1",
+  "fileSize": 158894226,
+  "releaseNotes": "Resenha do Brito: 23 cifras novas com V1 e Principal, repertorio de 29 posicoes, e o registro de uso retirado de Ajustes.",
   "required": false
 }
