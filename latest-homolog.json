@@ -1,9 +1,9 @@
 {
-  "versionName": "0.27.29-homolog",
-  "versionCode": 2729,
-  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.29/GabeDoCavaco-0.27.29-homolog.apk",
-  "sha256": "9542413cd6746ad0eacfd4dbd15129e42fc81780e500a0bc256e05903da6cfc5",
-  "fileSize": 158872906,
-  "releaseNotes": "Correcao: o log chega em segundos e nao em dez minutos, e a cifra do acervo passa a aparecer pelo titulo.",
+  "versionName": "0.27.30-homolog",
+  "versionCode": 2730,
+  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.30/GabeDoCavaco-0.27.30-homolog.apk",
+  "sha256": "3d147e3f5169a3b57bc2fee05ec6d7859aa390c3f4d70f37914f7b9624403361",
+  "fileSize": 158873310,
+  "releaseNotes": "A cifra do acervo passa a aparecer pelo titulo no painel. O acervo inteiro estava classificado como obra privada por causa de uma marca que faltava.",
   "required": false
 }
