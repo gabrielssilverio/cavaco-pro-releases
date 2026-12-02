@@ -1,9 +1,9 @@
 {
-  "versionName": "0.27.0",
-  "versionCode": 2700,
-  "downloadUrl": "https://raw.githubusercontent.com/gabrielssilverio/cavaco-pro-releases/main/CavacoPro-0.27.0.apk",
-  "sha256": "49603a101a7d8f8640b172999e06aa80a6b560a124ea235d0022312446994f9d",
-  "fileSize": 4034278,
-  "releaseNotes": "# CAVACO PRO 0.27.0\n\n• Karaokê automático: ✨ Sincronizar automaticamente, e a música inteira se alinha\n• Cole a transcrição do YouTube — no vídeo, \"Mostrar transcrição\", copie e cole aqui\n• Também aceita arquivo de legenda .srt, .vtt ou .lrc\n• Os acordes entram junto, na sílaba em que estão escritos na sua cifra\n• Refrão repetido na gravação é reconhecido: a cifra continua escrita uma vez só\n• Cada trecho mostra a confiança, e \"Só o incerto\" deixa você revisar apenas o duvidoso\n• \"Próximo incerto\" leva o vídeo direto ao trecho que precisa de olho\n• \"Corrigir o acorde agora\" acerta um acorde sozinho, no ouvido\n• O que você consertar à mão NÃO é perdido ao sincronizar de novo\n• A prévia mostra o que vai mudar antes de qualquer coisa valer\n• Legenda de outra música é recusada, em vez de sincronizar errado\n• O instante dos acordes é estimado, e a tela diz isso com todas as letras\n• A sincronização agora vai no backup da biblioteca\n• Funciona sem internet: só o vídeo precisa de conexão\n• Nenhum número entra no texto da sua cifra, e seus dados são preservados",
+  "versionName": "0.27.28-develop",
+  "versionCode": 2728,
+  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/develop-0.27.28/CavacoPro-0.27.28-develop.apk",
+  "sha256": "5e1255e38ef74bd94e8ef31d296fe21181cd3b4acfdd08ae5d0f83e13ed5e23a",
+  "fileSize": 157396735,
+  "releaseNotes": "Atualizacao interna.",
   "required": false
 }
