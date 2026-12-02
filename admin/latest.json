@@ -1,12 +1,12 @@
 {
   "product": "cavaco-pro-admin",
   "packageId": "com.cavacopro.admin",
-  "versionName": "0.1.5",
-  "versionCode": 105,
-  "downloadUrl": "https://raw.githubusercontent.com/gabrielssilverio/cavaco-pro-releases/main/admin/CavacoProAdmin-0.1.5.apk",
-  "sha256": "c25b53ff1fce18b5fd37efd0866de34ab83eb22738080b7dcb11be752a8b58eb",
-  "fileSize": 3463190,
-  "releaseNotes": "Uso: veja o que cada aparelho faz dentro do aplicativo, linha por linha. Fundadores e Planos tambem passam a aparecer no celular, pela tela Mais.",
+  "versionName": "0.1.6",
+  "versionCode": 106,
+  "downloadUrl": "https://raw.githubusercontent.com/gabrielssilverio/cavaco-pro-releases/main/admin/CavacoProAdmin-0.1.6.apk",
+  "sha256": "dded7a50e1d4bb33b47b67525733280fc3e60a9e0e40f9be82f8484166fb8ee4",
+  "fileSize": 3466214,
+  "releaseNotes": "Visao do uso: numeros, grafico por dia, a que hora se toca, cifras e acordes mais usados, retencao, versoes em campo e parque de aparelhos.",
   "required": false,
-  "publishedAt": "2026-12-01T02:31:30.731Z"
+  "publishedAt": "2026-12-02T16:48:45.230Z"
 }
