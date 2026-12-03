@@ -1,9 +1,9 @@
 {
-  "versionName": "0.27.31-homolog",
-  "versionCode": 2731,
-  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.31/GabeDoCavaco-0.27.31-homolog.apk",
-  "sha256": "e92a5fe53866633e8b84802a9cd718745e5a758c9abc23f0a2f2fa75e23b47e1",
-  "fileSize": 158894226,
-  "releaseNotes": "Resenha do Brito: 23 cifras novas com V1 e Principal, repertorio de 29 posicoes, e o registro de uso retirado de Ajustes.",
+  "versionName": "0.27.32-homolog",
+  "versionCode": 2732,
+  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.32/GabeDoCavaco-0.27.32-homolog.apk",
+  "sha256": "d86076d84bff1de786272e0b24813bb46ab8e40826fc6c9cbede1b0947915fff",
+  "fileSize": 158896194,
+  "releaseNotes": "Identificacao automatica do aparelho: fabricante, modelo, Android e versao instalada, assinados pela chave da licenca. Ninguem precisa reativar nada.",
   "required": false
 }
