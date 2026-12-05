@@ -1,9 +1,9 @@
 {
-  "versionName": "0.27.34-homolog",
-  "versionCode": 2734,
-  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.34/GabeDoCavaco-0.27.34-homolog.apk",
-  "sha256": "583bcd71aa67fd91a3f909040554d539cf08dcd2cf75026edd03d80f79e3e663",
-  "fileSize": 158910282,
-  "releaseNotes": "Tres trabalhos: as 7 cifras da carga 2 (Pai, Cerveja de Garrafa, Ainda Bem, Nosso Grito), o filtro de cifras por quantidade de acordes no Inicio, e o Modo Treino respeitando a versao e o tom que estao na tela.",
+  "versionName": "0.27.35-homolog",
+  "versionCode": 2735,
+  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.35/GabeDoCavaco-0.27.35-homolog.apk",
+  "sha256": "83b4c37b780b82229eb5405df711529d440e7891bb941c0cc156fcf465ae1d78",
+  "fileSize": 158910594,
+  "releaseNotes": "Homologacao 0.27.35",
   "required": false
 }
