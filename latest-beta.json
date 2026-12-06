@@ -1,9 +1,9 @@
 {
-  "versionName": "0.27.27-beta",
-  "versionCode": 2727,
-  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/beta-0.27.27/CavacoPro-0.27.27-beta-estrito.apk",
-  "sha256": "7f3d2813084624fceadfe2616128a27758f228e493ca04fee19a3818be08f6a4",
-  "fileSize": 158865698,
-  "releaseNotes": "As versoes Principal chegaram: cada cifra ganha uma segunda versao, com o tom proprio dela, ao lado da V1 que voce ja tinha. A sua V1 nao foi tocada. Mais: a licenca se revalida sozinha.",
+  "versionName": "0.27.38-beta",
+  "versionCode": 2738,
+  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/beta-0.27.38/CavacoPro-0.27.38-beta-estrito.apk",
+  "sha256": "7bf4e655e796db6a7705f7865b071780ccf8a5788fbd841ed92a4427fffeee7d",
+  "fileSize": 158968618,
+  "releaseNotes": "A area Aprender virou escola de cavaquinho: seis etapas, do absoluto zero as especializacoes, com nivelamento na entrada e teste que destrava os assuntos que voce ja sabe. Escola de ritmo e de levadas com 25 aulas — pulso, sincope, contratempo, samba, pagode, raiz e partido-alto, com a levada correndo no tempo na tela. Quadradinhos, percepcao musical e harmonia avancada entraram na trilha. Filtro de cifras por quantidade de acordes, de 2 a 7. Modo Treino dentro de cada cifra. E os acordes que voce marca e os que os exercicios medem passaram a se falar.",
   "required": false
 }
