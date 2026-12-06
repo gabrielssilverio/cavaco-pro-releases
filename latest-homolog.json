@@ -1,9 +1,9 @@
 {
-  "versionName": "0.27.36-homolog",
-  "versionCode": 2736,
-  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.36/GabeDoCavaco-0.27.36-homolog.apk",
-  "sha256": "0771cfdba0f918e2c7ed10e380a9fe5e63e4b6ab5173c546c65fa2e09c9789d8",
-  "fileSize": 158968294,
-  "releaseNotes": "A area Aprender virou escola. Seis etapas, do absoluto zero as especializacoes, com nivelamento na entrada e teste que destrava os assuntos que voce ja sabe. A escola de ritmo e de levadas saiu de 5 para 25 aulas: pulso, sincope, contratempo, samba, pagode, raiz e partido-alto, com a levada correndo no tempo na tela. Quadradinhos, percepcao musical, harmonia estendida e rearmonizacao entraram na trilha. E os acordes que voce marca e os que os exercicios medem passaram a se falar: 55 modulos, 144 aulas, 551 exercicios.",
+  "versionName": "0.27.37-homolog",
+  "versionCode": 2737,
+  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.37/GabeDoCavaco-0.27.37-homolog.apk",
+  "sha256": "9119f1647b2880b51266269d4a932a8a369eb3c1f6c3cc0df76f66b424b589fa",
+  "fileSize": 158968386,
+  "releaseNotes": "Agora a Area de estudo aparece: na barra de baixo, entre Toca Junto e Repertorios, e no Inicio, abaixo dos Quadradinhos. Na 0.27.36 a escola inteira entrou e nao havia como chegar nela pela barra do beta.",
   "required": false
 }
