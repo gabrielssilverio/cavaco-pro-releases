@@ -1,9 +1,9 @@
 {
-  "versionName": "0.27.37-homolog",
-  "versionCode": 2737,
-  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.37/GabeDoCavaco-0.27.37-homolog.apk",
-  "sha256": "9119f1647b2880b51266269d4a932a8a369eb3c1f6c3cc0df76f66b424b589fa",
-  "fileSize": 158968386,
-  "releaseNotes": "Agora a Area de estudo aparece: na barra de baixo, entre Toca Junto e Repertorios, e no Inicio, abaixo dos Quadradinhos. Na 0.27.36 a escola inteira entrou e nao havia como chegar nela pela barra do beta.",
+  "versionName": "0.27.38-homolog",
+  "versionCode": 2738,
+  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.38/GabeDoCavaco-0.27.38-homolog.apk",
+  "sha256": "5eb0d8b2dfa811149cb7dc6f2e8b8cd09438fe29cd7538c4749bab4928e29b68",
+  "fileSize": 158968646,
+  "releaseNotes": "As cifras de demonstracao do proprio aplicativo sairam das listas: o filtro por quantidade de acordes mostra so musica com artista de verdade. As 18 de dominio publico (Chiquinha Gonzaga, Ernesto Nazareth, Jacob do Bandolim) continuam. E a importacao de tablatura em Meus choros esta bloqueada; o que voce ja importou continua ai.",
   "required": false
 }
