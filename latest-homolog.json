@@ -1,9 +1,9 @@
 {
-  "versionName": "0.27.38-homolog",
-  "versionCode": 2738,
-  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.38/GabeDoCavaco-0.27.38-homolog.apk",
-  "sha256": "5eb0d8b2dfa811149cb7dc6f2e8b8cd09438fe29cd7538c4749bab4928e29b68",
-  "fileSize": 158968646,
-  "releaseNotes": "As cifras de demonstracao do proprio aplicativo sairam das listas: o filtro por quantidade de acordes mostra so musica com artista de verdade. As 18 de dominio publico (Chiquinha Gonzaga, Ernesto Nazareth, Jacob do Bandolim) continuam. E a importacao de tablatura em Meus choros esta bloqueada; o que voce ja importou continua ai.",
+  "versionName": "0.27.39-homolog",
+  "versionCode": 2739,
+  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.39/GabeDoCavaco-0.27.39-homolog.apk",
+  "sha256": "f130b27e56447544623369a361fcfcd1090a7932164192e885fb72902b43ef0e",
+  "fileSize": 158966222,
+  "releaseNotes": "Homologacao 0.27.39",
   "required": false
 }
