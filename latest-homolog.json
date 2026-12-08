@@ -1,9 +1,9 @@
 {
-  "versionName": "0.27.40-homolog",
-  "versionCode": 2740,
-  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.40/GabeDoCavaco-0.27.40-homolog.apk",
-  "sha256": "d42b2725d9cc5c9d7a6fe3cbb0e1d57be3211605212a26e756939654160657db",
-  "fileSize": 158979090,
-  "releaseNotes": "NOVIDADE: AFINADOR INTEGRADO\nAfine seu cavaquinho direto pelo Gabe do Cavaco, pelo atalho na tela inicial.\nAfinacao automatica: toque a corda e o aplicativo descobre qual e\nAfinacao manual: escolha a corda e afine uma por uma\nAfinador cromatico, para qualquer nota e outros instrumentos\nPonteiro de -50 a +50 cents, com a nota, a oitava e as duas frequencias\nReferencia sonora das quatro cordas: D4, G4, B4 e D5\nCalibracao do diapasao, de 430 a 450 Hz\nFunciona sem internet, e nenhum audio e gravado ou enviado\nO microfone e pedido so quando voce abre o afinador e toca em comecar",
+  "versionName": "0.27.41-homolog",
+  "versionCode": 2741,
+  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.41/GabeDoCavaco-0.27.41-homolog.apk",
+  "sha256": "8b6264d78ea78d3b899bdf87b2c603138cd458f831cf05bad7800fa4db490a8f",
+  "fileSize": 158980598,
+  "releaseNotes": "AFINADOR: AGORA ELE OUVE A CORDA ATE O FIM\nCorrecao do relato de que o ponteiro parava rapido e nao ouvia bem a corda\nFiltro de ruido antes da analise: a corda fraca e em decaimento passa a ser lida\nErro de oitava eliminado: a quarta corda nao e mais confundida com a primeira\nQuando nao da para ler, o afinador fica calado em vez de apontar nota errada\nPonteiro mais firme com a nota parada, e ainda rapido quando voce gira a tarraxa\nA leitura sobrevive ao decaimento da dedilhada, em vez de apagar em meio segundo\nPainel de diagnostico nas configuracoes, para relatar problema com numero",
   "required": false
 }
