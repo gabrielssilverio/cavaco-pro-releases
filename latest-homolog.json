@@ -1,9 +1,9 @@
 {
-  "versionName": "0.27.39-homolog",
-  "versionCode": 2739,
-  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.39/GabeDoCavaco-0.27.39-homolog.apk",
-  "sha256": "f130b27e56447544623369a361fcfcd1090a7932164192e885fb72902b43ef0e",
-  "fileSize": 158966222,
-  "releaseNotes": "Homologacao 0.27.39",
+  "versionName": "0.27.40-homolog",
+  "versionCode": 2740,
+  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.40/GabeDoCavaco-0.27.40-homolog.apk",
+  "sha256": "d42b2725d9cc5c9d7a6fe3cbb0e1d57be3211605212a26e756939654160657db",
+  "fileSize": 158979090,
+  "releaseNotes": "NOVIDADE: AFINADOR INTEGRADO",
   "required": false
 }
