@@ -4,6 +4,6 @@
   "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.40/GabeDoCavaco-0.27.40-homolog.apk",
   "sha256": "d42b2725d9cc5c9d7a6fe3cbb0e1d57be3211605212a26e756939654160657db",
   "fileSize": 158979090,
-  "releaseNotes": "NOVIDADE: AFINADOR INTEGRADO",
+  "releaseNotes": "NOVIDADE: AFINADOR INTEGRADO\nAfine seu cavaquinho direto pelo Gabe do Cavaco, pelo atalho na tela inicial.\nAfinacao automatica: toque a corda e o aplicativo descobre qual e\nAfinacao manual: escolha a corda e afine uma por uma\nAfinador cromatico, para qualquer nota e outros instrumentos\nPonteiro de -50 a +50 cents, com a nota, a oitava e as duas frequencias\nReferencia sonora das quatro cordas: D4, G4, B4 e D5\nCalibracao do diapasao, de 430 a 450 Hz\nFunciona sem internet, e nenhum audio e gravado ou enviado\nO microfone e pedido so quando voce abre o afinador e toca em comecar",
   "required": false
 }
