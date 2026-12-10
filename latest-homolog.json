@@ -1,9 +1,9 @@
 {
-  "versionName": "0.27.41-homolog",
-  "versionCode": 2741,
-  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.41/GabeDoCavaco-0.27.41-homolog.apk",
-  "sha256": "8b6264d78ea78d3b899bdf87b2c603138cd458f831cf05bad7800fa4db490a8f",
-  "fileSize": 158980598,
-  "releaseNotes": "AFINADOR: AGORA ELE OUVE A CORDA ATE O FIM\nCorrecao do relato de que o ponteiro parava rapido e nao ouvia bem a corda\nFiltro de ruido antes da analise: a corda fraca e em decaimento passa a ser lida\nErro de oitava eliminado: a quarta corda nao e mais confundida com a primeira\nQuando nao da para ler, o afinador fica calado em vez de apontar nota errada\nPonteiro mais firme com a nota parada, e ainda rapido quando voce gira a tarraxa\nA leitura sobrevive ao decaimento da dedilhada, em vez de apagar em meio segundo\nPainel de diagnostico nas configuracoes, para relatar problema com numero",
+  "versionName": "0.27.42-homolog",
+  "versionCode": 2742,
+  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.42/GabeDoCavaco-0.27.42-homolog.apk",
+  "sha256": "f40a786cbace5dea41b44410d9186b7b154de8452a89e5c9a2031d23f9e12ef4",
+  "fileSize": 159768031,
+  "releaseNotes": "AFINADOR: TELA NOVA, DO ZERO\nMostrador em arco, com a nota grande dentro dele, sem card em volta\nA nota aparece como letra: D, G, B - sem numero de oitava e sem hertz\nNo lugar do desvio em cents, uma frase: Aperte um pouco, Quase la, Afinada!\nAs quatro cordas viraram circulos com a letra, verde quando afinada\nBarra de progresso de quatro tracos, cada traco e uma corda\nSeletor deslizante para instrumento e para automatico ou manual\nQuando o afinador nao tem certeza, ele diz Confira a corda em vez de mandar girar\nSem rolagem: a tela inteira cabe de uma vez em celular pequeno\nAs configuracoes tecnicas sairam da tela do musico e viraram painel de manutencao\nA deteccao, a precisao e as frequencias continuam exatamente as mesmas",
   "required": false
 }
