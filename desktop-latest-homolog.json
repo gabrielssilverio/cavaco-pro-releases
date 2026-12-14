@@ -1,0 +1,12 @@
+{
+  "versionName": "0.27.43-homolog",
+  "versionCode": 2743,
+  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/desktop-homolog-0.27.43/Gabe-do-Cavaco-Homolog-Setup-0.27.43.exe",
+  "sha256": "af5ef3e6fbe6b7eabba01f1035fe62517a62ff64ddc99329d548bb7859205bc6",
+  "fileSize": 122137027,
+  "releaseNotes": "PRIMEIRA VERSAO DO GABE DO CAVACO PARA WINDOWS\nInstalador .exe por usuario, sem senha de administrador.\nAtalho na area de trabalho e no menu Iniciar, com desinstalador.\nAtivacao por codigo, com a licenca amarrada a ESTE computador.\nFunciona sem internet depois de ativado, com revalidacao automatica.\nAfinador, Toca Junto, exercicios, repertorios e o acervo inteiro.\nAtualizacao pelo proprio aplicativo, com verificacao de integridade.\nSEM CERTIFICADO COMERCIAL DE ASSINATURA: o SmartScreen vai avisar.\nConfira o sha-256 antes de executar. Ver docs/DESKTOP_SEGURANCA.md.",
+  "required": false,
+  "platform": "windows",
+  "codeSigning": "AUSENTE — nao ha certificado comercial neste projeto",
+  "installerGuid": "2b7d94e1-6c03-4f58-8a1d-3e95c7b24a60"
+}
