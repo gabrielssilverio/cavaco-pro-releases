@@ -1,12 +1,12 @@
 {
   "product": "cavaco-pro-admin",
   "packageId": "com.cavacopro.admin",
-  "versionName": "0.1.6",
-  "versionCode": 106,
-  "downloadUrl": "https://raw.githubusercontent.com/gabrielssilverio/cavaco-pro-releases/main/admin/CavacoProAdmin-0.1.6.apk",
-  "sha256": "dded7a50e1d4bb33b47b67525733280fc3e60a9e0e40f9be82f8484166fb8ee4",
-  "fileSize": 3466214,
-  "releaseNotes": "Visao do uso: numeros, grafico por dia, a que hora se toca, cifras e acordes mais usados, retencao, versoes em campo e parque de aparelhos.",
+  "versionName": "0.1.8",
+  "versionCode": 108,
+  "downloadUrl": "https://raw.githubusercontent.com/gabrielssilverio/cavaco-pro-releases/main/admin/CavacoProAdmin-0.1.8.apk",
+  "sha256": "25778f9e82bded3effb35e38b55c025fe41c7ca9850942ab4b0dd9f198aed1e6",
+  "fileSize": 3482622,
+  "releaseNotes": "A",
   "required": false,
-  "publishedAt": "2026-12-02T16:48:45.230Z"
+  "publishedAt": "2026-12-18T12:25:30.073Z"
 }
