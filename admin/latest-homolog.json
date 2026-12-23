@@ -1,0 +1,12 @@
+{
+  "product": "cavaco-pro-admin",
+  "packageId": "com.cavacopro.admin",
+  "versionName": "0.1.9-homolog",
+  "versionCode": 109,
+  "downloadUrl": "https://raw.githubusercontent.com/gabrielssilverio/cavaco-pro-releases/main/admin/CavacoProAdmin-0.1.9-homolog.apk",
+  "sha256": "f096b89a90776106938fb5d03bb79357f0feea5a95f8654f908149d5465506cb",
+  "fileSize": 3482706,
+  "releaseNotes": "Canal de atualizacao proprio da homologacao: o painel de validacao passa a se atualizar sozinho, sem tocar no canal do celular do administrador. O canal agora SEGUE O SERVIDOR — um build que fala com a homologacao le o manifesto da homologacao, e esquecer uma variavel de ambiente deixou de ser capaz de misturar os dois.",
+  "required": false,
+  "publishedAt": "2026-12-23T01:49:16.340Z"
+}
