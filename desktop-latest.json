@@ -1,0 +1,12 @@
+{
+  "versionName": "0.27.55",
+  "versionCode": 2755,
+  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/desktop-0.27.55/Gabe-do-Cavaco-Setup-0.27.55.exe",
+  "sha256": "352be6af313193b5f374708e1156da4855d0b45b8e529fd98bcc3930fb6508bb",
+  "fileSize": 122506829,
+  "releaseNotes": "0.27.55 producao: distribuicao de conteudo (shell vazio, acervo + videos baixam apos a licenca). Primeiro release de desktop em producao.",
+  "required": false,
+  "platform": "windows",
+  "codeSigning": "AUSENTE — nao ha certificado comercial neste projeto",
+  "installerGuid": "8f3c2a16-5d47-4b9e-9c21-7a6e0d4f1b83"
+}
