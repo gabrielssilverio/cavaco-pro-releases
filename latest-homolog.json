@@ -1,9 +1,9 @@
 {
-  "versionName": "0.27.47-homolog",
-  "versionCode": 2747,
-  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.47/GabeDoCavaco-0.27.47-homolog.apk",
-  "sha256": "25cdc50de30359b6940fe9eb4a74ee85d68b65dfded3767ed1e9514a2b5d4917",
-  "fileSize": 158994627,
-  "releaseNotes": "A LISTA VOLTA ONDE VOCE ESTAVA.\nRolar ate a musica 150, abrir a cifra e voltar devolvia a lista no TOPO.\nAgora ela volta exatamente onde estava, com a musica aberta na mesma\naltura da tela.\nVale em todas as listas — catalogo, busca por titulo, por artista e por\ntrecho da letra, favoritos, repertorios, pagina do artista, quadradinhos,\nfiltros por tonalidade, mais tocadas e ultimas adicionadas — e por\nqualquer caminho de volta: o botao do cabecalho, o botao do Android, o\ngesto de voltar e o botao do computador.\nA BUSCA E OS FILTROS VOLTAM JUNTO. Pesquisar, filtrar por tom, abrir uma\ncifra e voltar devolve a mesma pesquisa, o mesmo filtro e a mesma posicao.\nCADA LISTA LEMBRA DO LUGAR DELA: o catalogo na musica 150 e os favoritos\nna 12 nao se misturam.\nSem rolagem suave e sem salto: ninguem ve a lista subir do topo ate a\nmusica. E qualquer gesto seu cancela o ajuste na hora.",
+  "versionName": "0.27.52-homolog",
+  "versionCode": 2752,
+  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.52/GabeDoCavaco-0.27.52-homolog.apk",
+  "sha256": "919be4cd2a2cf1c1872cd230339c95b7613f4693bcf5719ab7407d84386c7521",
+  "fileSize": 5586641,
+  "releaseNotes": "shell vazio: conteudo baixa apos licenca (nova arquitetura de distribuicao)",
   "required": false
 }
