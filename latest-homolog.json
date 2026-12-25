@@ -1,9 +1,9 @@
 {
-  "versionName": "0.27.52-homolog",
-  "versionCode": 2752,
-  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.52/GabeDoCavaco-0.27.52-homolog.apk",
-  "sha256": "919be4cd2a2cf1c1872cd230339c95b7613f4693bcf5719ab7407d84386c7521",
-  "fileSize": 5586641,
-  "releaseNotes": "shell vazio: conteudo baixa apos licenca (nova arquitetura de distribuicao)",
+  "versionName": "0.27.54-homolog",
+  "versionCode": 2754,
+  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.54/GabeDoCavaco-0.27.54-homolog.apk",
+  "sha256": "e3a5b43aa6246aefa5ebfa4f9985689f07279506812ebc51b5d759e6256d7f1b",
+  "fileSize": 5586669,
+  "releaseNotes": "0.27.54 homolog: corrige tela preta do shell vazio (acervo stripado sem ETAPAS/ESPECIALIZACOES)",
   "required": false
 }
