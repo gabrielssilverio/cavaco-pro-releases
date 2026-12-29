@@ -1,0 +1,22 @@
+{
+  "versao": 1,
+  "faixas": [
+    {
+      "id": "teste-de-publicacao",
+      "title": "Teste de publicacao",
+      "artist": "Gabe do Cavaco - homologacao",
+      "key": "G",
+      "duration": 60,
+      "video": {
+        "url": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/videoke-homolog-teste-de-publicacao/video.mp4",
+        "sha256": "7c9da5ebd146ae5775d9142666ba90bb7d2b0cd1a183d0ec307d9119ee1c418a",
+        "bytes": 1796923
+      },
+      "poster": {
+        "url": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/videoke-homolog-teste-de-publicacao/poster.jpg",
+        "sha256": "b19ffee417fc206819ae2bcfd1574c1a1844b36b2c0611a6384760b61d8e75fb",
+        "bytes": 53686
+      }
+    }
+  ]
+}
