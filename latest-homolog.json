@@ -1,9 +1,9 @@
 {
-  "versionName": "0.27.59-homolog",
-  "versionCode": 2759,
-  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.59/GabeDoCavaco-0.27.59-homolog.apk",
-  "sha256": "f918cff03d030e8d6dd1625949445c22aca4526cc0c90e66c9c001e50fcead5d",
-  "fileSize": 6158793,
-  "releaseNotes": "0.27.59 homolog: download da midia do Toca Junto no Android (o plugin nao criava a pasta), stub do acervo com a forma certa, e atualizacao obrigatoria no primeiro acesso",
+  "versionName": "0.27.60-homolog",
+  "versionCode": 2760,
+  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.60/GabeDoCavaco-0.27.60-homolog.apk",
+  "sha256": "9fe2cc00dbc60d34c33567612bdf4f4075ae4c8f27b81d92a7d601e3a0285de1",
+  "fileSize": 6158805,
+  "releaseNotes": "0.27.60 homolog: teste de atualizacao remota - prova que a licenca e a biblioteca sobrevivem a troca de versao",
   "required": false
 }
