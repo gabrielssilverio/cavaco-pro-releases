@@ -1,9 +1,9 @@
 {
-  "versionName": "0.27.60-homolog",
-  "versionCode": 2760,
-  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.60/GabeDoCavaco-0.27.60-homolog.apk",
-  "sha256": "9fe2cc00dbc60d34c33567612bdf4f4075ae4c8f27b81d92a7d601e3a0285de1",
-  "fileSize": 6158805,
-  "releaseNotes": "0.27.60 homolog: teste de atualizacao remota - prova que a licenca e a biblioteca sobrevivem a troca de versao",
+  "versionName": "0.27.61-homolog",
+  "versionCode": 2761,
+  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.61/GabeDoCavaco-0.27.61-homolog.apk",
+  "sha256": "4c0db84d8169fce17c7630bd4b7e735483317a9219168fb0938628655a2057ec",
+  "fileSize": 6159289,
+  "releaseNotes": "0.27.61 homolog: o Toca Junto do Android ganhou o botao de baixar o video que falta - aparece so para o que nao esta no aparelho e some quando nao falta nada",
   "required": false
 }
