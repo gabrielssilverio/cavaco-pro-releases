@@ -1,9 +1,9 @@
 {
-  "versionName": "0.27.54-homolog",
-  "versionCode": 2754,
-  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.54/GabeDoCavaco-0.27.54-homolog.apk",
-  "sha256": "e3a5b43aa6246aefa5ebfa4f9985689f07279506812ebc51b5d759e6256d7f1b",
-  "fileSize": 5586669,
-  "releaseNotes": "0.27.54 homolog: corrige tela preta do shell vazio (acervo stripado sem ETAPAS/ESPECIALIZACOES)",
+  "versionName": "0.27.59-homolog",
+  "versionCode": 2759,
+  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.59/GabeDoCavaco-0.27.59-homolog.apk",
+  "sha256": "f918cff03d030e8d6dd1625949445c22aca4526cc0c90e66c9c001e50fcead5d",
+  "fileSize": 6158793,
+  "releaseNotes": "0.27.59 homolog: download da midia do Toca Junto no Android (o plugin nao criava a pasta), stub do acervo com a forma certa, e atualizacao obrigatoria no primeiro acesso",
   "required": false
 }
