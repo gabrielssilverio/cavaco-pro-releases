@@ -1,9 +1,9 @@
 {
-  "versionName": "0.27.62-homolog",
-  "versionCode": 2762,
-  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.62/GabeDoCavaco-0.27.62-homolog.apk",
-  "sha256": "5f99123fbfb87a208eac274617fc7eff39ab7ffc46034d9194ae79d6ee2e8856",
-  "fileSize": 6159293,
-  "releaseNotes": "0.27.62 homolog: conserta as faixas que existiam aparecendo como faltando depois da atualizacao do catalogo",
+  "versionName": "0.27.63-homolog",
+  "versionCode": 2763,
+  "downloadUrl": "https://github.com/gabrielssilverio/cavaco-pro-releases/releases/download/homolog-0.27.63/GabeDoCavaco-0.27.63-homolog.apk",
+  "sha256": "ef9ff15a46ca5d74c259607158e5e831479526ac860aedde620abb158483271f",
+  "fileSize": 6159297,
+  "releaseNotes": "0.27.63 homolog: o portao do acervo passa a valer para a variante beta - o APK comercial sai vazio de verdade",
   "required": false
 }
